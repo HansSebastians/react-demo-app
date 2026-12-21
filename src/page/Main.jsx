@@ -24,7 +24,7 @@ export function Main() {
                 <TextField
                     size="small"
                     value={userInput}
-                    placeholder="Search by name"
+                    placeholder="Search by title"
                     onChange={(event) => setUserInput(event.target.value)}
                 />
             </div>
