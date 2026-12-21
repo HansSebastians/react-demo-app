@@ -3,7 +3,7 @@ import { useParams } from "react-router"
 import { getDetailById } from "../service/api.js"
 import { useNavigate } from "react-router";
 import { Button, Card } from "@mui/material"
-import { Loading } from "../components/loading.jsx";
+import { Loading } from "../components/Loading.jsx";
 
 export function Detail() {
     const { id } = useParams()

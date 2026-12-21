@@ -2,12 +2,13 @@ import { useEffect, useState } from "react";
 import { getData } from "../service/api";
 import { ListTable } from "../components/table";
 import { useDebounce } from "../hooks/debounce";
-import { useParams } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 import { decode } from "../service/security";
 import { Card, TextField } from "@mui/material";
 
 export function Main() {
     const { key } = useParams()
+    const navigate = useNavigate();
     const [dataFromAPI, setDataFromAPI] = useState([]);
     const [userInput, setUserInput] = useState('')
     const debounceInput = useDebounce(userInput);
