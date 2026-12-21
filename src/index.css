@@ -1,0 +1,32 @@
+@layer theme, base, mui, components, utilities, appy;
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #d9596f;
+    --color-primary-dark: #c2475d;
+}
+
+@layer base {
+    html, body, #root {
+        height: 100%;
+        margin: 0;
+    }
+
+    body {
+        background: url('./assets/Mount.png') center top / 100% auto repeat-y;
+    }
+}
+
+@layer components {
+    .page-center {
+        @apply fixed inset-0 flex items-center justify-center;
+    }
+
+    .card-box {
+        @apply rounded-3xl;
+    }
+
+    .btn-primary {
+        @apply bg-primary text-white hover:bg-primary-dark;
+    }
+}
