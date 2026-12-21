@@ -1,20 +1,39 @@
-<<<<<<< HEAD
-# React + Vite
+# React Demo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple React app with a mock phone login, a searchable post list, and a detail page.
 
-Currently, two official plugins are available:
+## Features
+- Phone number login with validation and error messages
+- Post list from [JSONPlaceholder](https://jsonplaceholder.typicode.com)
+- Debounced search by title
+- Post detail page with a back button
+- Loading skeleton on the detail page
+- Unit tests for phone validation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+React, Vite, React Router, Material UI, Tailwind CSS, jose, Vitest
 
-## React Compiler
+## Getting Started
+Requires [Bun](https://bun.sh).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/HansSebastians/react-demo-app.git
+cd react-demo-app
+bun install
+bun run dev
+```
 
-## Expanding the Oxlint configuration
+Then open the URL shown in the terminal (usually http://localhost:5173).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-=======
-# react-demo-app
->>>>>>> f1a7a4214d419e86c62ceca70aa3d9dd3f67c4bd
+## Scripts
+| Command | Description |
+|---|---|
+| `bun run dev` | Start the development server |
+| `bun run build` | Build for production |
+| `bun run test` | Run unit tests |
+
+## Mock Login
+Phone number: `+254712345678`
+
+## Note
+The JWT is created and verified in the browser for demo purposes only. It is not secure for production.
